@@ -1,0 +1,11 @@
+Feature,Importance
+num__past_due_days,0.997251738235262
+num__terms,0.002748261764738013
+num__Principal,0.0
+num__age,0.0
+cat__education_Bechalor,0.0
+cat__education_High School or Below,0.0
+cat__education_Master or Above,0.0
+cat__education_college,0.0
+cat__Gender_female,0.0
+cat__Gender_male,0.0

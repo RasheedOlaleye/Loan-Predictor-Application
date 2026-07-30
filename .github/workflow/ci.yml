@@ -1,0 +1,50 @@
+name: Loan Decision Tree CI
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+
+      - name: Install Dependencies
+        run: uv sync
+
+      - name: Ruff
+        run: uv run ruff check .
+
+      - name: Black
+        run: uv run black --check .
+
+      - name: isort
+        run: uv run isort . --check-only
+
+      - name: Pytest
+        run: uv run pytest
+
+      - name: Build API Docker Image
+        run: docker build -t loan-api .
+
+      - name: Validate Docker Compose
+        run: docker compose config

@@ -1,0 +1,15 @@
+artifact_uri: file:///mlflow/mlruns/493532628092871044/5c5ff880c55b487390c3e2f3190c30de/artifacts
+end_time: 1785446913084
+entry_point_name: ''
+experiment_id: '493532628092871044'
+lifecycle_stage: active
+run_id: 5c5ff880c55b487390c3e2f3190c30de
+run_name: entropy_depth_7
+run_uuid: 5c5ff880c55b487390c3e2f3190c30de
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1785446904539
+status: 3
+tags: []
+user_id: Eminent

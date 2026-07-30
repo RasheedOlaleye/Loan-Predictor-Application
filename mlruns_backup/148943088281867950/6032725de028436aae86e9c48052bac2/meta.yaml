@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/ML/Tree/mlruns/148943088281867950/6032725de028436aae86e9c48052bac2/artifacts
+end_time: 1785332170785
+entry_point_name: ''
+experiment_id: '148943088281867950'
+lifecycle_stage: active
+run_id: 6032725de028436aae86e9c48052bac2
+run_name: Tree_entropy_depth_5
+run_uuid: 6032725de028436aae86e9c48052bac2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1785332162365
+status: 3
+tags: []
+user_id: Eminent

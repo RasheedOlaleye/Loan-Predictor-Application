@@ -1,0 +1,11 @@
+FROM python:3.12-slim
+
+WORKDIR /mlflow
+
+RUN pip install --no-cache-dir mlflow==2.22.5
+
+RUN mkdir -p /mlflow/mlruns
+
+EXPOSE 5000
+
+CMD ["mlflow", "server", "--backend-store-uri", "file:///mlflow/mlruns", "--default-artifact-root", "file:///mlflow/mlruns", "--host", "0.0.0.0", "--port", "5000"]

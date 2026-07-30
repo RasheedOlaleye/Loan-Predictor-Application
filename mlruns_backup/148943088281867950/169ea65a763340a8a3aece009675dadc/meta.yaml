@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/ML/Tree/mlruns/148943088281867950/169ea65a763340a8a3aece009675dadc/artifacts
+end_time: 1785431304266
+entry_point_name: ''
+experiment_id: '148943088281867950'
+lifecycle_stage: active
+run_id: 169ea65a763340a8a3aece009675dadc
+run_name: gini_depth_3
+run_uuid: 169ea65a763340a8a3aece009675dadc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1785431295533
+status: 3
+tags: []
+user_id: Eminent
