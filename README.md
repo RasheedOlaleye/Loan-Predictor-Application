@@ -329,8 +329,7 @@ pytest
 
 ## Streamlit
 
-https://YOUR_STREAMLIT_URL
-
+https://rasheedolaleye-loan-predictor-application-app-egioiq.streamlit.app/Prediction_History
 ## FastAPI
 
 https://loan-predictor-application-production.up.railway.app/
