@@ -1,5 +1,5 @@
 artifact_uri: file:///mlflow/mlruns/493532628092871044/8463554e0bca42e892856235a566768d/artifacts
-end_time: null
+end_time: 1785525328289
 entry_point_name: ''
 experiment_id: '493532628092871044'
 lifecycle_stage: active
@@ -10,6 +10,6 @@ source_name: ''
 source_type: 4
 source_version: ''
 start_time: 1785525314728
-status: 1
+status: 3
 tags: []
 user_id: Eminent
