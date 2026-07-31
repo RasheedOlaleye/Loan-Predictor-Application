@@ -1,0 +1,4 @@
+Timestamp,Principal,terms,past_due_days,age,education,Gender,loan_duration,days_to_pay,Prediction,Confidence
+2026-07-31 19:59:20,1000,7,0,30,High School or Below,male,30,30,PAIDOFF,1.0
+2026-07-31 20:08:54,1000,7,0,30,High School or Below,male,30,30,PAIDOFF,1.0
+2026-07-31 20:09:12,1000,7,4,22,High School or Below,female,30,30,COLLECTION_PAIDOFF,1.0

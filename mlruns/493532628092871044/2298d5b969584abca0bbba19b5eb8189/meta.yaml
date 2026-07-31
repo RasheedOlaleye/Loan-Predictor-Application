@@ -1,0 +1,15 @@
+artifact_uri: file:///mlflow/mlruns/493532628092871044/2298d5b969584abca0bbba19b5eb8189/artifacts
+end_time: 1785525256939
+entry_point_name: ''
+experiment_id: '493532628092871044'
+lifecycle_stage: active
+run_id: 2298d5b969584abca0bbba19b5eb8189
+run_name: gini_depth_10
+run_uuid: 2298d5b969584abca0bbba19b5eb8189
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1785525246092
+status: 3
+tags: []
+user_id: Eminent
